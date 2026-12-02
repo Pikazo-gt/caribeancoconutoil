@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Caribean Coconut Oil · Productos artesanales 100% orgánicos · Chiquimula</title>
+<meta name="description" content="Caribean Coconut Oil by Kathe Eaton: aceite de batana, aceite de coco, cremas, splash y productos artesanales 100% orgánicos en Chiquimula, Guatemala. Pide por WhatsApp.">
+<meta property="og:title" content="Caribean Coconut Oil">
+<meta property="og:description" content="Productos artesanales 100% orgánicos · Chiquimula, Guatemala">
+<meta property="og:image" content="img/muneca.webp">
+<meta name="theme-color" content="#740000">
+<link rel="icon" href="img/muneca.webp">
+<style>
+@font-face{font-family:"Kaushan Script";src:url(fonts/kaushan.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Jost;font-weight:400;src:url(fonts/jost-400.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Jost;font-weight:400;src:url(fonts/jost-ext-400.woff2) format("woff2");font-display:swap;unicode-range:U+0100-024F,U+1E00-1EFF}
+@font-face{font-family:Jost;font-weight:500;src:url(fonts/jost-500.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Jost;font-weight:500;src:url(fonts/jost-ext-500.woff2) format("woff2");font-display:swap;unicode-range:U+0100-024F,U+1E00-1EFF}
+@font-face{font-family:Jost;font-weight:600;src:url(fonts/jost-600.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Jost;font-weight:600;src:url(fonts/jost-ext-600.woff2) format("woff2");font-display:swap;unicode-range:U+0100-024F,U+1E00-1EFF}
+@font-face{font-family:Jost;font-weight:700;src:url(fonts/jost-700.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Jost;font-weight:700;src:url(fonts/jost-ext-700.woff2) format("woff2");font-display:swap;unicode-range:U+0100-024F,U+1E00-1EFF}
+:root{
+  --vino:#740000; --vino2:#4a0a05; --oro:#F5A115; --oro2:#E0A02D; --crema:#FEF7D0; --papel:#FBF3DF;
+  --tinta:#3A1A12; --verde:#2E8B4E; --naranja:#E8741A;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Jost,system-ui,sans-serif;color:var(--tinta);background:var(--papel);line-height:1.5;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+.k{font-family:"Kaushan Script",cursive;font-weight:400}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+
+/* ---------- barra superior ---------- */
+.top{position:fixed;inset:0 0 auto 0;z-index:50;display:flex;align-items:center;justify-content:space-between;padding:10px 18px;transition:.35s;background:transparent}
+.top.solid{background:rgba(74,10,5,.92);backdrop-filter:blur(8px);box-shadow:0 6px 24px rgba(0,0,0,.18)}
+.top .brand{display:flex;align-items:center;gap:10px}
+.top .brand img.m{width:38px;height:38px;border-radius:50%;box-shadow:0 0 0 2px var(--oro)}
+.top .brand img.w{height:26px;width:auto;opacity:0;transform:translateY(-6px);transition:.35s}
+.top.solid .brand img.w{opacity:1;transform:none}
+.top nav{display:flex;gap:18px;font-weight:600;font-size:15px;color:var(--crema)}
+.top nav a{opacity:.85;transition:.2s}.top nav a:hover{opacity:1;color:var(--oro)}
+@media(max-width:720px){.top nav{display:none}}
+
+/* ---------- portada ---------- */
+.hero{position:relative;min-height:100svh;display:grid;place-items:center;text-align:center;color:var(--crema);overflow:hidden;
+  background:radial-gradient(120% 80% at 50% 0%,#8e1408 0%,var(--vino) 45%,var(--vino2) 100%)}
+.hero .tex{position:absolute;inset:-10%;background:url(img/fondo-batana.webp) center/520px repeat;opacity:.16;mix-blend-mode:luminosity;will-change:transform}
+.hero .glow{position:absolute;width:70vmax;height:70vmax;border-radius:50%;background:radial-gradient(circle,rgba(245,161,21,.28),transparent 60%);top:-20vmax;left:50%;transform:translateX(-50%);animation:breath 7s ease-in-out infinite}
+@keyframes breath{50%{opacity:.6;transform:translateX(-50%) scale(1.08)}}
+.spark{position:absolute;width:6px;height:6px;border-radius:50%;background:var(--oro);opacity:0;animation:rise linear infinite}
+@keyframes rise{0%{transform:translateY(20vh);opacity:0}10%{opacity:.9}90%{opacity:.6}100%{transform:translateY(-110vh);opacity:0}}
+.hero-in{position:relative;padding:110px 20px 70px;display:flex;flex-direction:column;align-items:center}
+.doll{position:relative;width:min(62vw,280px);aspect-ratio:1;margin-bottom:18px}
+.doll img{width:100%;height:100%;border-radius:50%;animation:float 6s ease-in-out infinite;box-shadow:0 20px 60px rgba(0,0,0,.35)}
+.doll:before{content:"";position:absolute;inset:-12px;border-radius:50%;border:2px dashed rgba(245,161,21,.7);animation:spin 40s linear infinite}
+.doll:after{content:"";position:absolute;inset:-26px;border-radius:50%;border:1px solid rgba(254,247,208,.18)}
+@keyframes float{50%{transform:translateY(-10px)}}
+@keyframes spin{to{transform:rotate(360deg)}}
+.hero .wm{width:min(64vw,260px);margin:6px auto 6px}
+.hero h1{font-size:clamp(40px,9vw,74px);line-height:1;color:#fff;text-shadow:3px 3px 0 #1d1d1b;transform:rotate(-3deg);margin:12px 0 14px}
+.hero p.sub{font-weight:600;letter-spacing:.18em;text-transform:uppercase;font-size:clamp(12px,2.8vw,15px);color:var(--oro)}
+.hero p.loc{margin-top:6px;opacity:.85;font-size:15px}
+.cta{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:26px}
+.btn{display:inline-flex;align-items:center;gap:9px;padding:14px 22px;border-radius:999px;font-weight:700;font-size:16px;transition:transform .2s,box-shadow .2s,background .2s;cursor:pointer;border:0}
+.btn svg{width:20px;height:20px}
+.btn.wa{background:#25D366;color:#fff;box-shadow:0 10px 24px rgba(37,211,102,.35)}
+.btn.wa:hover{transform:translateY(-2px);box-shadow:0 14px 30px rgba(37,211,102,.45)}
+.btn.ghost{background:rgba(254,247,208,.12);color:var(--crema);border:1.5px solid rgba(254,247,208,.45)}
+.btn.ghost:hover{background:rgba(254,247,208,.22)}
+.btn.oro{background:var(--oro);color:var(--vino2)}
+.btn.oro:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(245,161,21,.4)}
+.scrolldown{position:absolute;bottom:18px;left:50%;transform:translateX(-50%);width:26px;height:42px;border:2px solid rgba(254,247,208,.5);border-radius:14px}
+.scrolldown:after{content:"";position:absolute;left:50%;top:8px;width:4px;height:8px;margin-left:-2px;border-radius:2px;background:var(--oro);animation:wheel 1.6s infinite}
+@keyframes wheel{to{transform:translateY(14px);opacity:0}}
+
+/* franja kente */
+.kente{height:14px;background:repeating-linear-gradient(90deg,var(--oro) 0 22px,var(--verde) 22px 34px,#C8291B 34px 56px,var(--vino2) 56px 62px,var(--naranja) 62px 84px,var(--vino2) 84px 90px)}
+.kente.thin{height:8px}
+
+/* secciones */
+section{padding:84px 0}
+.eyebrow{display:inline-block;font-weight:700;letter-spacing:.2em;text-transform:uppercase;font-size:13px;color:var(--naranja)}
+h2.k{font-size:clamp(38px,7vw,58px);line-height:1.05;color:var(--vino);margin:6px 0 10px}
+h2.k:after{content:"";display:block;width:70px;height:5px;border-radius:5px;background:var(--oro);margin-top:12px}
+.center{text-align:center}.center h2.k:after{margin-left:auto;margin-right:auto}
+.lead{font-size:18px;max-width:620px}
+.center .lead{margin:0 auto}
+
+/* reveal */
+.rv{opacity:0;transform:translateY(34px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.2,1)}
+.rv.in{opacity:1;transform:none}
+.rv.d1{transition-delay:.1s}.rv.d2{transition-delay:.2s}.rv.d3{transition-delay:.3s}
+
+/* batana destacada */
+.star{background:linear-gradient(180deg,var(--papel),#f6e6cc)}
+.star .grid{display:grid;grid-template-columns:1fr 1.1fr;gap:46px;align-items:center}
+@media(max-width:820px){.star .grid{grid-template-columns:1fr}}
+.label3d{position:relative;max-width:300px;margin:0 auto;perspective:900px}
+.label3d img{border-radius:10px;filter:drop-shadow(0 26px 30px rgba(74,10,5,.35));transition:transform .5s;transform:rotateY(-12deg) rotateZ(2deg)}
+.label3d:hover img{transform:rotateY(0) rotateZ(0)}
+.badge{position:absolute;top:-14px;right:-6px;width:92px;height:92px;border-radius:50%;background:var(--oro);color:var(--vino2);display:grid;place-items:center;text-align:center;font-weight:800;font-size:13px;line-height:1.1;letter-spacing:.05em;box-shadow:0 10px 24px rgba(0,0,0,.2);animation:wobble 4s ease-in-out infinite}
+@keyframes wobble{50%{transform:rotate(10deg) scale(1.05)}}
+.feat{list-style:none;margin:22px 0 26px;display:grid;gap:12px}
+.feat li{display:flex;gap:12px;align-items:flex-start;font-size:16.5px}
+.feat li b{color:var(--vino)}
+.feat .ic{flex:none;width:34px;height:34px;border-radius:50%;background:var(--vino);display:grid;place-items:center;color:var(--oro);font-weight:800}
+
+/* catálogo */
+.chips{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:26px 0 30px}
+.chip{border:1.5px solid #e2c99b;background:#fff8ea;color:var(--vino);padding:9px 16px;border-radius:999px;font-weight:600;font-size:15px;cursor:pointer;transition:.25s}
+.chip.on,.chip:hover{background:var(--vino);color:var(--crema);border-color:var(--vino)}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:18px}
+.card{position:relative;background:#fff;border-radius:22px;padding:18px 18px 16px;display:flex;flex-direction:column;box-shadow:0 10px 30px rgba(74,10,5,.08);transition:transform .35s,box-shadow .35s,opacity .35s;overflow:hidden}
+.card:hover{transform:translateY(-6px);box-shadow:0 20px 40px rgba(74,10,5,.16)}
+.card .ph{height:210px;border-radius:16px;display:grid;place-items:center;padding:14px;margin-bottom:14px;background:var(--bg,#f3e4c8);position:relative;overflow:hidden}
+.card .ph:before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 50% 120%,rgba(255,255,255,.55),transparent 60%)}
+.card .ph img{position:relative;max-height:182px;max-width:100%;width:auto;filter:drop-shadow(0 10px 12px rgba(0,0,0,.22));transition:transform .45s}
+.card:hover .ph img{transform:scale(1.06) rotate(-2deg)}
+.card .ph.wide img{max-height:none;width:100%;height:auto}
+.card h3{font-family:"Kaushan Script",cursive;font-weight:400;font-size:26px;line-height:1.1;color:var(--vino)}
+.card .tag{font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--naranja);margin:4px 0 6px}
+.card p{font-size:15px;flex:1}
+.card .pedir{margin-top:12px;align-self:flex-start;display:inline-flex;align-items:center;gap:7px;font-weight:700;font-size:14.5px;color:#128C4A;padding:8px 14px;border-radius:999px;background:#e9f9ef;transition:.2s}
+.card .pedir:hover{background:#25D366;color:#fff}
+.card .pedir svg{width:17px;height:17px}
+.card.hide{display:none}
+.card.nuevo:after{content:"NUEVO";position:absolute;top:14px;right:-30px;transform:rotate(45deg);background:var(--oro);color:var(--vino2);font-weight:800;font-size:11px;letter-spacing:.1em;padding:4px 36px}
+
+/* flow */
+.flow{background:radial-gradient(120% 90% at 80% 0%,#5b1a12,#2a0d09);color:var(--crema);position:relative;overflow:hidden}
+.flow .kpat{position:absolute;inset:0;opacity:.07;background:repeating-linear-gradient(45deg,var(--oro) 0 2px,transparent 2px 18px)}
+.flow .grid{position:relative;display:grid;grid-template-columns:.9fr 1.1fr;gap:40px;align-items:center}
+@media(max-width:820px){.flow .grid{grid-template-columns:1fr;text-align:center}}
+.flow h2.k{color:var(--oro)}
+.flow .logo{width:min(70vw,260px);margin:0 auto;animation:spin 60s linear infinite;filter:drop-shadow(0 10px 30px rgba(0,0,0,.4))}
+.flow .pics{display:flex;gap:14px;margin:24px 0}
+@media(max-width:820px){.flow .pics{justify-content:center}}
+.flow .pics img{width:31%;max-width:150px;aspect-ratio:1;object-fit:cover;border-radius:50%;box-shadow:0 0 0 3px var(--oro),0 12px 26px rgba(0,0,0,.35);transition:transform .35s}
+.flow .pics img:hover{transform:scale(1.07)}
+.flow .note{font-weight:600;letter-spacing:.14em;text-transform:uppercase;font-size:13px;color:var(--oro)}
+
+/* visítanos */
+.visit .box{display:grid;grid-template-columns:1.2fr .8fr;gap:22px;align-items:stretch}
+@media(max-width:820px){.visit .box{grid-template-columns:1fr}}
+.vcard{background:#fff;border-radius:24px;padding:28px;box-shadow:0 10px 30px rgba(74,10,5,.08)}
+.vcard .row{display:flex;gap:14px;align-items:flex-start;margin:14px 0;font-size:17px}
+.vcard .row svg{flex:none;width:26px;height:26px;color:var(--vino)}
+.social{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+.social a{display:flex;align-items:center;gap:10px;justify-content:center;padding:16px;border-radius:18px;font-weight:700;color:#fff;transition:transform .2s}
+.social a:hover{transform:translateY(-3px)}
+.social svg{width:22px;height:22px}
+.s-ig{background:linear-gradient(45deg,#f9a03f,#d62976 55%,#962fbf)}
+.s-fb{background:#1877F2}.s-tt{background:#111}.s-wa{background:#25D366}
+
+footer{background:var(--vino2);color:var(--crema);text-align:center;padding:40px 20px 110px}
+footer img.f{width:170px;margin:0 auto 10px;opacity:.9}
+footer small{opacity:.6}
+
+/* botón flotante */
+.fab{position:fixed;right:16px;bottom:16px;z-index:60;width:60px;height:60px;border-radius:50%;background:#25D366;display:grid;place-items:center;box-shadow:0 10px 26px rgba(0,0,0,.3);animation:pulse 2.4s infinite}
+.fab svg{width:32px;height:32px;color:#fff}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(37,211,102,.55),0 10px 26px rgba(0,0,0,.3)}70%{box-shadow:0 0 0 18px rgba(37,211,102,0),0 10px 26px rgba(0,0,0,.3)}100%{box-shadow:0 0 0 0 rgba(37,211,102,0),0 10px 26px rgba(0,0,0,.3)}}
+
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute">
+  <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21h.01c5.46 0 9.91-4.45 9.91-9.91A9.85 9.85 0 0 0 12.04 2zm5.8 14.06c-.24.68-1.42 1.31-1.95 1.36-.5.05-.97.24-3.27-.68-2.77-1.09-4.52-3.92-4.66-4.1-.13-.18-1.11-1.48-1.11-2.82s.7-2 .95-2.27c.25-.27.54-.34.72-.34h.52c.17 0 .39-.06.61.47.24.55.79 1.9.86 2.04.07.14.11.3.02.48-.09.18-.14.3-.27.46l-.41.48c-.14.13-.28.28-.12.55.16.27.71 1.17 1.52 1.89 1.05.93 1.93 1.22 2.2 1.36.27.14.43.11.59-.07.16-.18.68-.79.86-1.07.18-.27.36-.23.61-.14.25.09 1.58.75 1.85.88.27.14.45.2.52.32.07.11.07.66-.17 1.34z"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M12 21s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="9" r="2.5" fill="none" stroke="currentColor" stroke-width="2"/></symbol>
+  <symbol id="i-tel" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2"/></symbol>
+  <symbol id="i-ig" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.5" cy="6.5" r="1.2" fill="currentColor"/></symbol>
+  <symbol id="i-fb" viewBox="0 0 24 24"><path fill="currentColor" d="M14 8h3V4h-3c-2.8 0-4.5 1.8-4.5 4.6V11H7v4h2.5v7h4v-7h3l.5-4h-3.5V8.8c0-.5.3-.8.5-.8z"/></symbol>
+  <symbol id="i-tt" viewBox="0 0 24 24"><path fill="currentColor" d="M16.6 5.8A4.3 4.3 0 0 1 15.5 3h-3.3v12.4a2.6 2.6 0 1 1-1.8-2.5V9.5a5.9 5.9 0 1 0 5.1 5.9V9.1a7.4 7.4 0 0 0 4.3 1.4V7.2a4.3 4.3 0 0 1-3.2-1.4z"/></symbol>
+</svg>
+
+<header class="top" id="top">
+  <a class="brand" href="#inicio"><img class="m" src="img/muneca.webp" alt="Caribean Coconut Oil"><img class="w" src="img/logo-coconutoil.svg" alt="Caribean Coconut Oil"></a>
+  <nav><a href="#batana">Batana</a><a href="#productos">Productos</a><a href="#trenzas">Trenzas</a><a href="#visitanos">Visítanos</a></nav>
+</header>
+
+<main id="inicio">
+  <!-- PORTADA -->
+  <section class="hero" style="padding:0">
+    <div class="tex" id="tex"></div>
+    <div class="glow"></div>
+    <div id="sparks"></div>
+    <div class="hero-in">
+      <div class="doll rv"><img src="img/muneca.webp" alt="Muñeca de Caribean Coconut Oil"></div>
+      <img class="wm rv d1" src="img/logo-coconutoil.svg" alt="Caribean Coconut Oil">
+      <h1 class="k rv d2">Belleza natural afrocaribeña</h1>
+      <p class="sub rv d2">Productos artesanales 100% orgánicos</p>
+      <p class="loc rv d3">Chiquimula, Guatemala · by Kathe Eaton</p>
+      <div class="cta rv d3">
+        <a class="btn wa" href="https://wa.me/message/ENXH3SQMKCIUJ1" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg>Escríbenos</a>
+        <a class="btn ghost" href="#productos">Ver productos</a>
+      </div>
+    </div>
+    <div class="scrolldown"></div>
+  </section>
+  <div class="kente"></div>
+
+  <!-- BATANA -->
+  <section class="star" id="batana">
+    <div class="wrap grid">
+      <div class="label3d rv"><img src="img/p-batana.webp" alt="Etiqueta Batana Oil"><div class="badge">NUEVO<br>BATANA<br>OIL</div></div>
+      <div>
+        <span class="eyebrow rv">El «oro líquido»</span>
+        <h2 class="k rv d1">Aceite de batana</h2>
+        <p class="lead rv d1">Aceite natural extraído de las nueces de la palma americana, también conocido como aceite de ojón. 100% orgánico.</p>
+        <ul class="feat">
+          <li class="rv d1"><span class="ic">1</span><span><b>Cabello:</b> espesa y repara el cabello, da brillo y ayuda a oscurecer canas.</span></li>
+          <li class="rv d2"><span class="ic">2</span><span><b>Piel:</b> hidrata y protege la piel seca o áspera con un masaje suave.</span></li>
+          <li class="rv d3"><span class="ic">3</span><span><b>Resultados:</b> más claros en 4 a 6 semanas de uso.</span></li>
+        </ul>
+        <a class="btn oro rv d3" href="#" data-wa="Batana Oil"><svg><use href="#i-wa"/></svg>Pedir Batana Oil</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRODUCTOS -->
+  <section id="productos">
+    <div class="wrap center">
+      <span class="eyebrow rv">Hecho a mano</span>
+      <h2 class="k rv d1">Nuestros productos</h2>
+      <p class="lead rv d1">Fórmulas artesanales con el poder del coco. Elige el tuyo y pídelo directo por WhatsApp.</p>
+      <div class="chips rv d2" id="chips">
+        <button class="chip on" data-f="todos">Todos</button>
+        <button class="chip" data-f="cabello">Cabello</button>
+        <button class="chip" data-f="cuerpo">Cuerpo</button>
+        <button class="chip" data-f="splash">Splash</button>
+        <button class="chip" data-f="bienestar">Bienestar</button>
+      </div>
+    </div>
+    <div class="wrap"><div class="cards" id="cards"></div></div>
+  </section>
+  <div class="kente thin"></div>
+
+  <!-- CARIBEAN FLOW -->
+  <section class="flow" id="trenzas">
+    <div class="kpat"></div>
+    <div class="wrap grid">
+      <img class="logo rv" src="img/logo-flow.webp" alt="Caribean Flow">
+      <div>
+        <span class="note rv">Caribean Flow</span>
+        <h2 class="k rv d1">Trenzas africanas</h2>
+        <p class="lead rv d1">Elaboración de trenzas africanas con todo el estilo afrocaribeño. Elige tus colores y tu largo.</p>
+        <div class="pics rv d2">
+          <img src="img/trenzas1.webp" alt="Trenzas africanas moradas" loading="lazy">
+          <img src="img/trenzas2.webp" alt="Trenzas africanas de colores" loading="lazy">
+          <img src="img/trenzas3.webp" alt="Trenzas africanas en tonos naturales" loading="lazy">
+        </div>
+        <p class="note rv d2" style="margin-bottom:16px">Trabajamos bajo cita</p>
+        <a class="btn oro rv d3" href="#" data-wa-msg="Hola, quiero agendar una cita para trenzas africanas"><svg><use href="#i-wa"/></svg>Agendar mi cita</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- VISÍTANOS -->
+  <section class="visit" id="visitanos">
+    <div class="wrap">
+      <div class="center"><span class="eyebrow rv">Te esperamos</span><h2 class="k rv d1">Visítanos</h2></div>
+      <div class="box" style="margin-top:30px">
+        <div class="vcard rv">
+          <div class="row"><svg><use href="#i-pin"/></svg><span><b>4ta. calle 10-60, zona 1, Chiquimula</b><br>Frente a la iglesia mormona</span></div>
+          <div class="row"><svg><use href="#i-tel"/></svg><span>(+502) 5940-0250</span></div>
+          <a class="btn oro" style="margin-top:8px" href="https://www.google.com/maps/search/?api=1&query=4a+Calle+10-60+Zona+1+Chiquimula+Guatemala" target="_blank" rel="noopener"><svg><use href="#i-pin"/></svg>Cómo llegar</a>
+        </div>
+        <div class="social rv d1">
+          <a class="s-wa" href="https://wa.me/message/ENXH3SQMKCIUJ1" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg>WhatsApp</a>
+          <a class="s-ig" href="https://www.instagram.com/caribeancoconutoil" target="_blank" rel="noopener"><svg><use href="#i-ig"/></svg>Instagram</a>
+          <a class="s-fb" href="https://www.facebook.com/caribeancoconutoil" target="_blank" rel="noopener"><svg><use href="#i-fb"/></svg>Facebook</a>
+          <a class="s-tt" href="https://www.tiktok.com/@caribeancoconutoil" target="_blank" rel="noopener"><svg><use href="#i-tt"/></svg>TikTok</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<div class="kente"></div>
+<footer>
+  <img class="f" src="img/firma.svg" alt="By Kathe Eaton">
+  <p>Caribean Coconut Oil · Chiquimula, Guatemala</p>
+  <small>© <span id="y"></span> Caribean Coconut Oil</small>
+</footer>
+
+<a class="fab" href="https://wa.me/message/ENXH3SQMKCIUJ1" target="_blank" rel="noopener" aria-label="WhatsApp"><svg><use href="#i-wa"/></svg></a>
+
+<script>
+const WA = "50259400250";
+const waLink = m => `https://wa.me/${WA}?text=${encodeURIComponent(m)}`;
+const P = [
+  {n:"Batana Oil", c:"cabello", t:"Aceite de batana 100% orgánico", d:"Espesa y repara el cabello, da brillo y ayuda a oscurecer canas. Hidrata y protege la piel.", i:"batana", bg:"#f1d7c6", nuevo:true},
+  {n:"Banana Shampoo", c:"cabello", t:"Shampoo capilar 100% orgánico", d:"Con extracto de banana, aceite de coco y colágeno. Libre de sal.", i:"banana", bg:"#fbefb8"},
+  {n:"Capillary Cream", c:"cabello", t:"Crema capilar 100% orgánica", d:"Humecta y evita la resequedad del cabello, con brillo y suavidad natural.", i:"capilar", bg:"#f8d3e0", wide:true},
+  {n:"Mango Cream", c:"cuerpo", t:"Crema corporal 100% orgánica", d:"El poder nutritivo del aceite de coco con un exquisito aroma a mango.", i:"mango", bg:"#fde0bd"},
+  {n:"Eukalip Cream", c:"cuerpo", t:"Crema corporal 100% orgánica", d:"Nutre, protege y revitaliza tu piel; su aroma a eucalipto despierta tus sentidos.", i:"eukalip", bg:"#d5eae5"},
+  {n:"Grape Cream", c:"cuerpo", t:"Crema corporal 100% orgánica", d:"Nutre, protege y revitaliza tu piel con aroma a uva.", i:"uva", bg:"#e6d5ef"},
+  {n:"Sandi Cream", c:"cuerpo", t:"Crema corporal 100% orgánica", d:"Nutre, protege y revitaliza tu piel con aroma a sandía.", i:"sandia", bg:"#d9efc9"},
+  {n:"Coco Oil", c:"cuerpo", t:"Aceite de coco 100% orgánico", d:"Nuestro clásico: aceite de coco puro, hecho de forma artesanal.", i:"cocooil", bg:"#f5e5b5"},
+  {n:"Tropicura", c:"cuerpo", t:"Ungüento", d:"Alivia dolores, desinflama, regenera y protege la piel con el poder del coco y hierbas naturales.", i:"tropicura", bg:"#ead7c3"},
+  {n:"Sandi Splash", c:"splash", t:"Splash corporal", d:"Refresca, hidrata y cuida tu piel con un aroma que dura todo el día.", i:"s-sandia", bg:"#f8d0cc"},
+  {n:"Mango Splash", c:"splash", t:"Splash corporal", d:"Frescura instantánea con aroma a mango para después del sol.", i:"s-mango", bg:"#fde0bd"},
+  {n:"Eukalip Splash", c:"splash", t:"Splash corporal", d:"Frescura de eucalipto para tu piel en cualquier momento del día.", i:"s-eucalipto", bg:"#d5eae5"},
+  {n:"Grape Splash", c:"splash", t:"Splash corporal", d:"Hidratación ligera y refrescante con aroma a uva.", i:"s-uva", bg:"#e6d5ef"},
+  {n:"Shark Oil", c:"bienestar", t:"Aceite de tiburón 100% orgánico", d:"Aceite tradicional caribeño de uso tópico.", i:"shark", bg:"#cfe1e4", wide:true},
+  {n:"Güiffity", c:"bienestar", t:"Bebida medicinal", d:"Bebida artesanal de 7 plantas y hasta 38 raíces, hojas, ramas, flores y semillas. Contiene aguardiente.", i:"guiffity", bg:"#f3cdb8", wide:true},
+];
+const cards = document.getElementById("cards");
+cards.innerHTML = P.map((p,k)=>`
+  <article class="card rv ${p.nuevo?'nuevo':''}" data-c="${p.c}" style="transition-delay:${(k%4)*.07}s">
+    <div class="ph ${p.wide?'wide':''}" style="--bg:${p.bg}"><img src="img/p-${p.i}.webp" alt="${p.n}" loading="lazy"></div>
+    <h3>${p.n}</h3><div class="tag">${p.t}</div><p>${p.d}</p>
+    <a class="pedir" href="${waLink('Hola, me interesa '+p.n+' de Caribean Coconut Oil')}" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg>Pedir</a>
+  </article>`).join("");
+
+document.querySelectorAll("[data-wa]").forEach(a=>{a.href=waLink("Hola, me interesa "+a.dataset.wa+" de Caribean Coconut Oil");a.target="_blank";a.rel="noopener"});
+document.querySelectorAll("[data-wa-msg]").forEach(a=>{a.href=waLink(a.dataset.waMsg);a.target="_blank";a.rel="noopener"});
+
+// filtros
+document.getElementById("chips").addEventListener("click",e=>{
+  const b=e.target.closest(".chip"); if(!b) return;
+  document.querySelectorAll(".chip").forEach(x=>x.classList.toggle("on",x===b));
+  const f=b.dataset.f;
+  document.querySelectorAll(".card").forEach(c=>c.classList.toggle("hide",f!=="todos"&&c.dataset.c!==f));
+});
+
+// aparecer al hacer scroll
+const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add("in");io.unobserve(x.target)}}),{threshold:.12});
+document.querySelectorAll(".rv").forEach(el=>io.observe(el));
+
+// barra superior y parallax
+const top_=document.getElementById("top"), tex=document.getElementById("tex");
+addEventListener("scroll",()=>{const y=scrollY;top_.classList.toggle("solid",y>60);tex.style.transform=`translateY(${y*.25}px)`},{passive:true});
+
+// chispas doradas
+const sp=document.getElementById("sparks");
+for(let i=0;i<18;i++){const s=document.createElement("span");s.className="spark";s.style.left=Math.random()*100+"%";s.style.bottom="-10px";
+  const z=3+Math.random()*5;s.style.width=s.style.height=z+"px";s.style.animationDuration=(9+Math.random()*10)+"s";s.style.animationDelay=(-Math.random()*15)+"s";sp.appendChild(s)}
+document.getElementById("y").textContent=new Date().getFullYear();
+</script>
+</body>
+</html>
