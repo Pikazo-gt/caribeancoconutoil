@@ -5,11 +5,20 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Caribean Coconut Oil · Productos artesanales 100% orgánicos · Chiquimula</title>
 <meta name="description" content="Caribean Coconut Oil by Kathe Eaton: aceite de batana, aceite de coco, cremas, splash y productos artesanales 100% orgánicos en Chiquimula, Guatemala. Pide por WhatsApp.">
-<meta property="og:title" content="Caribean Coconut Oil">
-<meta property="og:description" content="Productos artesanales 100% orgánicos · Chiquimula, Guatemala">
-<meta property="og:image" content="img/muneca.webp">
+<link rel="canonical" href="https://pikazo-gt.github.io/caribeancoconutoil/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_GT">
+<meta property="og:url" content="https://pikazo-gt.github.io/caribeancoconutoil/">
+<meta property="og:title" content="Caribean Coconut Oil · Belleza natural afrocaribeña">
+<meta property="og:description" content="Productos artesanales 100% orgánicos · Chiquimula, Guatemala. Pide por WhatsApp.">
+<meta property="og:image" content="https://pikazo-gt.github.io/caribeancoconutoil/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Caribean Coconut Oil: belleza natural afrocaribeña">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#740000">
-<link rel="icon" href="img/muneca.webp">
+<link rel="icon" type="image/png" href="img/icon-192.png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
 <style>
 @font-face{font-family:"Kaushan Script";src:url(fonts/kaushan.woff2) format("woff2");font-display:swap}
 @font-face{font-family:Jost;font-weight:400;src:url(fonts/jost-400.woff2) format("woff2");font-display:swap}
@@ -41,7 +50,19 @@ a{color:inherit;text-decoration:none}
 .top.solid .brand img.w{opacity:1;transform:none}
 .top nav{display:flex;gap:18px;font-weight:600;font-size:15px;color:var(--crema)}
 .top nav a{opacity:.85;transition:.2s}.top nav a:hover{opacity:1;color:var(--oro)}
-@media(max-width:720px){.top nav{display:none}}
+.burger{display:none;width:44px;height:44px;border:0;border-radius:50%;background:rgba(74,10,5,.6);color:var(--crema);cursor:pointer;place-items:center}
+.burger i,.burger i:before,.burger i:after{display:block;width:20px;height:2px;border-radius:2px;background:currentColor;transition:.25s}
+.burger i{position:relative}.burger i:before,.burger i:after{content:"";position:absolute;left:0}
+.burger i:before{top:-6px}.burger i:after{top:6px}
+.top.open{background:rgba(74,10,5,.97)}
+.top.open .burger i{background:transparent}.top.open .burger i:before{top:0;transform:rotate(45deg)}.top.open .burger i:after{top:0;transform:rotate(-45deg)}
+@media(max-width:720px){
+  .burger{display:grid}
+  .top nav{position:absolute;top:100%;left:12px;right:12px;margin-top:6px;flex-direction:column;gap:0;padding:8px;background:rgba(74,10,5,.97);border-radius:18px;box-shadow:0 16px 40px rgba(0,0,0,.35);opacity:0;pointer-events:none;transform:translateY(-8px);transition:.25s}
+  .top.open nav{opacity:1;pointer-events:auto;transform:none}
+  .top nav a{padding:15px 16px;font-size:18px;opacity:1;border-radius:12px}
+  .top nav a:active{background:rgba(254,247,208,.1)}
+}
 
 /* ---------- portada ---------- */
 .hero{position:relative;min-height:100svh;display:grid;place-items:center;text-align:center;color:var(--crema);overflow:hidden;
@@ -112,7 +133,8 @@ h2.k:after{content:"";display:block;width:70px;height:5px;border-radius:5px;back
 .chip{border:1.5px solid #e2c99b;background:#fff8ea;color:var(--vino);padding:9px 16px;border-radius:999px;font-weight:600;font-size:15px;cursor:pointer;transition:.25s}
 .chip.on,.chip:hover{background:var(--vino);color:var(--crema);border-color:var(--vino)}
 .cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:18px}
-.card{position:relative;background:#fff;border-radius:22px;padding:18px 18px 16px;display:flex;flex-direction:column;box-shadow:0 10px 30px rgba(74,10,5,.08);transition:transform .35s,box-shadow .35s,opacity .35s;overflow:hidden}
+.card{position:relative;background:#fff;border-radius:22px;padding:18px 18px 16px;display:flex;flex-direction:column;box-shadow:0 10px 30px rgba(74,10,5,.08);transition:transform .35s,box-shadow .35s,opacity .35s;overflow:hidden;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.card:focus-visible{outline:3px solid var(--oro);outline-offset:3px}
 .card:hover{transform:translateY(-6px);box-shadow:0 20px 40px rgba(74,10,5,.16)}
 .card .ph{height:210px;border-radius:16px;display:grid;place-items:center;padding:14px;margin-bottom:14px;background:var(--bg,#f3e4c8);position:relative;overflow:hidden}
 .card .ph:before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 50% 120%,rgba(255,255,255,.55),transparent 60%)}
@@ -126,6 +148,21 @@ h2.k:after{content:"";display:block;width:70px;height:5px;border-radius:5px;back
 .card .pedir:hover{background:#25D366;color:#fff}
 .card .pedir svg{width:17px;height:17px}
 .card.hide{display:none}
+.card .meta{font-size:13.5px;font-weight:600;color:var(--tinta);opacity:.75;margin:-2px 0 6px}
+.card .meta b{color:var(--vino);opacity:1;font-size:16px}
+.card .age{position:absolute;top:12px;left:12px;z-index:2;background:var(--vino);color:var(--crema);font-weight:800;font-size:12px;letter-spacing:.06em;padding:4px 9px;border-radius:999px}
+@media(max-width:560px){
+  .cards{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+  .card{padding:10px 10px 12px;border-radius:18px}
+  .card .ph{height:150px;padding:8px;margin-bottom:10px;border-radius:13px}
+  .card .ph img{max-height:132px}
+  .card h3{font-size:21px}
+  .card .tag{font-size:10.5px;letter-spacing:.08em}
+  .card p{font-size:13.5px;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;flex:none;margin-bottom:6px}
+  .card .pedir{font-size:13px;padding:7px 11px;margin-top:auto}
+  .card.nuevo:after{font-size:9px;right:-34px;top:11px;padding:3px 34px}
+  .card .age{top:8px;left:8px;font-size:11px;padding:3px 8px}
+}
 .card.nuevo:after{content:"NUEVO";position:absolute;top:14px;right:-30px;transform:rotate(45deg);background:var(--oro);color:var(--vino2);font-weight:800;font-size:11px;letter-spacing:.1em;padding:4px 36px}
 
 /* flow */
@@ -159,10 +196,56 @@ footer img.f{width:170px;margin:0 auto 10px;opacity:.9}
 footer small{opacity:.6}
 
 /* botón flotante */
-.fab{position:fixed;right:16px;bottom:16px;z-index:60;width:60px;height:60px;border-radius:50%;background:#25D366;display:grid;place-items:center;box-shadow:0 10px 26px rgba(0,0,0,.3);animation:pulse 2.4s infinite}
+.fab{position:fixed;right:16px;bottom:16px;z-index:60;width:60px;height:60px;border-radius:50%;background:#25D366;display:grid;place-items:center;box-shadow:0 10px 26px rgba(0,0,0,.3);animation:pulse 2.4s infinite;opacity:0;transform:scale(.6);pointer-events:none;transition:opacity .3s,transform .3s}
+.fab.show{opacity:1;transform:none;pointer-events:auto}
 .fab svg{width:32px;height:32px;color:#fff}
 @keyframes pulse{0%{box-shadow:0 0 0 0 rgba(37,211,102,.55),0 10px 26px rgba(0,0,0,.3)}70%{box-shadow:0 0 0 18px rgba(37,211,102,0),0 10px 26px rgba(0,0,0,.3)}100%{box-shadow:0 0 0 0 rgba(37,211,102,0),0 10px 26px rgba(0,0,0,.3)}}
 
+
+/* ficha de producto (estilo publicación) */
+body.lock{overflow:hidden}
+.pm{position:fixed;inset:0;z-index:100;display:none;align-items:center;justify-content:center;padding:18px;background:rgba(12,4,3,.94);backdrop-filter:blur(6px)}
+.pm.open{display:flex;animation:pmin .25s ease}
+@keyframes pmin{from{opacity:0}}
+.pm-x{position:absolute;top:12px;right:12px;z-index:5;width:46px;height:46px;border:0;border-radius:50%;background:rgba(254,247,208,.14);color:var(--crema);font-size:26px;line-height:1;cursor:pointer}
+.pm-x:hover{background:rgba(254,247,208,.26)}
+.pm-card{position:relative;width:min(1000px,100%);max-height:calc(100dvh - 36px);display:grid;grid-template-columns:1.1fr .9fr;background:#fffaf0;border-radius:22px;overflow:hidden;box-shadow:0 30px 80px rgba(0,0,0,.6)}
+.pm-media{position:relative;min-height:min(560px,calc(100dvh - 36px));background:var(--bg,#f3e4c8)}
+.pm-track{position:absolute;inset:0;display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;overscroll-behavior-x:contain}
+.pm-track::-webkit-scrollbar{display:none}
+.pm-slide{flex:0 0 100%;scroll-snap-align:center;display:grid;place-items:center;grid-template-rows:100%;grid-template-columns:100%;padding:26px;height:100%;min-height:0}
+.pm-slide img{width:100%;height:100%;object-fit:contain;filter:drop-shadow(0 14px 18px rgba(0,0,0,.25))}
+.pm-slide video{max-width:100%;max-height:100%;border-radius:12px}
+.pm-slide video{background:#000}
+.pm-arr{position:absolute;top:50%;z-index:3;width:44px;height:44px;margin-top:-22px;border:0;border-radius:50%;background:rgba(255,250,240,.92);color:var(--vino);font-size:22px;font-weight:800;cursor:pointer;box-shadow:0 6px 16px rgba(0,0,0,.22);display:none}
+.pm-arr.l{left:12px}.pm-arr.r{right:12px}
+.pm.multi .pm-arr{display:grid;place-items:center}
+.pm-arr[disabled]{opacity:0;pointer-events:none}
+.pm-dots{position:absolute;left:50%;bottom:14px;transform:translateX(-50%);z-index:3;display:none;justify-content:center;gap:7px;padding:7px 11px;border-radius:999px;background:rgba(255,250,240,.9)}
+.pm.multi .pm-dots{display:flex}
+.pm-dots b{width:8px;height:8px;border-radius:50%;background:rgba(74,10,5,.3);transition:.2s}
+.pm-dots b.on{background:var(--vino);transform:scale(1.25)}
+.pm-side{display:flex;flex-direction:column;min-height:0;overflow-y:auto}
+.pm-head{display:flex;align-items:center;gap:11px;padding:14px 62px 14px 18px;border-bottom:1px solid #eadcc0;font-weight:700;color:var(--vino)}
+.pm-head img{width:38px;height:38px;border-radius:50%;box-shadow:0 0 0 2px var(--oro)}
+.pm-head small{display:block;font-weight:500;color:var(--tinta);opacity:.7;font-size:13px}
+.pm-body{padding:20px 20px 24px;display:grid;gap:12px;align-content:start}
+.pm-body h3{font-family:"Kaushan Script",cursive;font-weight:400;font-size:38px;line-height:1.05;color:var(--vino)}
+.pm-body .tag{font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--naranja)}
+.pm-body .meta{font-weight:600}.pm-body .meta b{color:var(--vino);font-size:22px}
+.pm-body p{font-size:16.5px}
+.pm-body h4{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--naranja);margin-bottom:-6px}
+.pm-age{background:#fdecea;border:1.5px solid #e9b4ac;color:#7a1d12;border-radius:14px;padding:10px 14px;font-weight:600;font-size:14.5px}
+.pm-body .btn{justify-self:start;margin-top:4px}
+@media(max-width:760px){
+  .pm{padding:0;align-items:stretch}
+  .pm-card{display:flex;flex-direction:column;width:100%;height:100dvh;max-height:100dvh;border-radius:0;overflow-y:auto}
+  .pm-media{flex:none;height:50dvh;min-height:0}
+  .pm-side{overflow:visible;flex:none}
+  .pm-x{top:10px;right:10px;background:rgba(12,4,3,.55)}
+  .pm-slide{padding:18px}
+  .pm-body h3{font-size:34px}
+}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
 </style>
 </head>
@@ -179,7 +262,8 @@ footer small{opacity:.6}
 
 <header class="top" id="top">
   <a class="brand" href="#inicio"><img class="m" src="img/muneca.webp" alt="Caribean Coconut Oil"><img class="w" src="img/logo-coconutoil.svg" alt="Caribean Coconut Oil"></a>
-  <nav><a href="#batana">Batana</a><a href="#productos">Productos</a><a href="#trenzas">Trenzas</a><a href="#visitanos">Visítanos</a></nav>
+  <button class="burger" id="burger" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="nav"><i></i></button>
+  <nav id="nav"><a href="#batana">Batana</a><a href="#productos">Productos</a><a href="#trenzas">Trenzas</a><a href="#visitanos">Visítanos</a></nav>
 </header>
 
 <main id="inicio">
@@ -189,7 +273,7 @@ footer small{opacity:.6}
     <div class="glow"></div>
     <div id="sparks"></div>
     <div class="hero-in">
-      <div class="doll rv"><img src="img/muneca.webp" alt="Muñeca de Caribean Coconut Oil"></div>
+      <div class="doll rv"><img src="img/muneca.webp" alt="Muñeca de Caribean Coconut Oil" fetchpriority="high"></div>
       <img class="wm rv d1" src="img/logo-coconutoil.svg" alt="Caribean Coconut Oil">
       <h1 class="k rv d2">Belleza natural afrocaribeña</h1>
       <p class="sub rv d2">Productos artesanales 100% orgánicos</p>
@@ -212,9 +296,9 @@ footer small{opacity:.6}
         <h2 class="k rv d1">Aceite de batana</h2>
         <p class="lead rv d1">Aceite natural extraído de las nueces de la palma americana, también conocido como aceite de ojón. 100% orgánico.</p>
         <ul class="feat">
-          <li class="rv d1"><span class="ic">1</span><span><b>Cabello:</b> espesa y repara el cabello, da brillo y ayuda a oscurecer canas.</span></li>
+          <li class="rv d1"><span class="ic">1</span><span><b>Cabello:</b> hidrata, suaviza y da brillo natural al cabello seco o maltratado.</span></li>
           <li class="rv d2"><span class="ic">2</span><span><b>Piel:</b> hidrata y protege la piel seca o áspera con un masaje suave.</span></li>
-          <li class="rv d3"><span class="ic">3</span><span><b>Resultados:</b> más claros en 4 a 6 semanas de uso.</span></li>
+          <li class="rv d3"><span class="ic">3</span><span><b>Modo de uso:</b> aplica en cabello o piel; en el cabello déjalo actuar y enjuaga. 2 a 3 veces por semana, con constancia de 4 a 6 semanas.</span></li>
         </ul>
         <a class="btn oro rv d3" href="#" data-wa="Batana Oil"><svg><use href="#i-wa"/></svg>Pedir Batana Oil</a>
       </div>
@@ -266,7 +350,8 @@ footer small{opacity:.6}
       <div class="box" style="margin-top:30px">
         <div class="vcard rv">
           <div class="row"><svg><use href="#i-pin"/></svg><span><b>4ta. calle 10-60, zona 1, Chiquimula</b><br>Frente a la iglesia mormona</span></div>
-          <div class="row"><svg><use href="#i-tel"/></svg><span>(+502) 5940-0250</span></div>
+          <div class="row"><svg><use href="#i-tel"/></svg><span><a href="tel:+50259400250"><b>(+502) 5940-0250</b></a><br>Toca para llamar</span></div>
+          <!-- HORARIO: pendiente de confirmar con la clienta. Al tenerlo, agregar aquí una fila con el ícono de reloj. -->
           <a class="btn oro" style="margin-top:8px" href="https://www.google.com/maps/search/?api=1&query=4a+Calle+10-60+Zona+1+Chiquimula+Guatemala" target="_blank" rel="noopener"><svg><use href="#i-pin"/></svg>Cómo llegar</a>
         </div>
         <div class="social rv d1">
@@ -287,13 +372,33 @@ footer small{opacity:.6}
   <small>© <span id="y"></span> Caribean Coconut Oil</small>
 </footer>
 
-<a class="fab" href="https://wa.me/message/ENXH3SQMKCIUJ1" target="_blank" rel="noopener" aria-label="WhatsApp"><svg><use href="#i-wa"/></svg></a>
+<div class="pm" id="pm" role="dialog" aria-modal="true" aria-labelledby="pm-title" aria-hidden="true">
+  <button class="pm-x" id="pm-x" type="button" aria-label="Cerrar">&times;</button>
+  <div class="pm-card">
+    <div class="pm-media" id="pm-media">
+      <div class="pm-track" id="pm-track"></div>
+      <button class="pm-arr l" id="pm-prev" type="button" aria-label="Anterior">&#8249;</button>
+      <button class="pm-arr r" id="pm-next" type="button" aria-label="Siguiente">&#8250;</button>
+      <div class="pm-dots" id="pm-dots"></div>
+    </div>
+    <div class="pm-side">
+      <div class="pm-head"><img src="img/muneca.webp" alt=""><span>caribeancoconutoil<small>Chiquimula, Guatemala</small></span></div>
+      <div class="pm-body" id="pm-body"></div>
+    </div>
+  </div>
+</div>
+
+<a class="fab" id="fab" href="https://wa.me/message/ENXH3SQMKCIUJ1" target="_blank" rel="noopener" aria-label="WhatsApp"><svg><use href="#i-wa"/></svg></a>
 
 <script>
 const WA = "50259400250";
 const waLink = m => `https://wa.me/${WA}?text=${encodeURIComponent(m)}`;
+/* Campos de cada producto (todos opcionales menos n, c, t, d, i, bg):
+   tam:"100 ml" · pr:"Q45" · uso:"modo de uso" · res:"resultados" · mayor:true (aviso +18)
+   m:[{t:"img",src:"img/ejemplo.webp",alt:"..."},{t:"video",src:"img/ejemplo.mp4",poster:"img/ejemplo.webp"}]  ← galería de la ficha.
+   Si no hay "m", la ficha muestra la etiqueta. */
 const P = [
-  {n:"Batana Oil", c:"cabello", t:"Aceite de batana 100% orgánico", d:"Espesa y repara el cabello, da brillo y ayuda a oscurecer canas. Hidrata y protege la piel.", i:"batana", bg:"#f1d7c6", nuevo:true},
+  {n:"Batana Oil", c:"cabello", t:"Aceite de batana 100% orgánico", d:"Aceite puro de batana. Hidrata y suaviza el cabello y la piel, con brillo natural.", i:"batana", bg:"#f1d7c6", nuevo:true, uso:"Aplica en el cabello o la piel; en el cabello déjalo actuar y enjuaga. 2 a 3 veces por semana."},
   {n:"Banana Shampoo", c:"cabello", t:"Shampoo capilar 100% orgánico", d:"Con extracto de banana, aceite de coco y colágeno. Libre de sal.", i:"banana", bg:"#fbefb8"},
   {n:"Capillary Cream", c:"cabello", t:"Crema capilar 100% orgánica", d:"Humecta y evita la resequedad del cabello, con brillo y suavidad natural.", i:"capilar", bg:"#f8d3e0", wide:true},
   {n:"Mango Cream", c:"cuerpo", t:"Crema corporal 100% orgánica", d:"El poder nutritivo del aceite de coco con un exquisito aroma a mango.", i:"mango", bg:"#fde0bd"},
@@ -301,19 +406,22 @@ const P = [
   {n:"Grape Cream", c:"cuerpo", t:"Crema corporal 100% orgánica", d:"Nutre, protege y revitaliza tu piel con aroma a uva.", i:"uva", bg:"#e6d5ef"},
   {n:"Sandi Cream", c:"cuerpo", t:"Crema corporal 100% orgánica", d:"Nutre, protege y revitaliza tu piel con aroma a sandía.", i:"sandia", bg:"#d9efc9"},
   {n:"Coco Oil", c:"cuerpo", t:"Aceite de coco 100% orgánico", d:"Nuestro clásico: aceite de coco puro, hecho de forma artesanal.", i:"cocooil", bg:"#f5e5b5"},
-  {n:"Tropicura", c:"cuerpo", t:"Ungüento", d:"Alivia dolores, desinflama, regenera y protege la piel con el poder del coco y hierbas naturales.", i:"tropicura", bg:"#ead7c3"},
+  {n:"Tropicura", c:"cuerpo", t:"Ungüento", d:"Ungüento de coco y hierbas naturales, de uso tradicional para aliviar dolores y desinflamar. Protege y cuida la piel.", i:"tropicura", bg:"#ead7c3"},
   {n:"Sandi Splash", c:"splash", t:"Splash corporal", d:"Refresca, hidrata y cuida tu piel con un aroma que dura todo el día.", i:"s-sandia", bg:"#f8d0cc"},
   {n:"Mango Splash", c:"splash", t:"Splash corporal", d:"Frescura instantánea con aroma a mango para después del sol.", i:"s-mango", bg:"#fde0bd"},
   {n:"Eukalip Splash", c:"splash", t:"Splash corporal", d:"Frescura de eucalipto para tu piel en cualquier momento del día.", i:"s-eucalipto", bg:"#d5eae5"},
   {n:"Grape Splash", c:"splash", t:"Splash corporal", d:"Hidratación ligera y refrescante con aroma a uva.", i:"s-uva", bg:"#e6d5ef"},
   {n:"Shark Oil", c:"bienestar", t:"Aceite de tiburón 100% orgánico", d:"Aceite tradicional caribeño de uso tópico.", i:"shark", bg:"#cfe1e4", wide:true},
-  {n:"Güiffity", c:"bienestar", t:"Bebida medicinal", d:"Bebida artesanal de 7 plantas y hasta 38 raíces, hojas, ramas, flores y semillas. Contiene aguardiente.", i:"guiffity", bg:"#f3cdb8", wide:true},
+  {n:"Güiffity", c:"bienestar", t:"Bebida tradicional garífuna", d:"Bebida artesanal de 7 plantas y hasta 38 raíces, hojas, ramas, flores y semillas. Contiene aguardiente.", i:"guiffity", bg:"#f3cdb8", wide:true, mayor:true},
 ];
 const cards = document.getElementById("cards");
+const esc=t=>String(t).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const metaLine=p=>(p.tam||p.pr)?`<div class="meta">${p.tam?esc(p.tam):""}${p.tam&&p.pr?" · ":""}${p.pr?`<b>${esc(p.pr)}</b>`:""}</div>`:"";
 cards.innerHTML = P.map((p,k)=>`
-  <article class="card rv ${p.nuevo?'nuevo':''}" data-c="${p.c}" style="transition-delay:${(k%4)*.07}s">
-    <div class="ph ${p.wide?'wide':''}" style="--bg:${p.bg}"><img src="img/p-${p.i}.webp" alt="${p.n}" loading="lazy"></div>
-    <h3>${p.n}</h3><div class="tag">${p.t}</div><p>${p.d}</p>
+  <article class="card rv ${p.nuevo?'nuevo':''}" data-c="${p.c}" data-k="${k}" tabindex="0" role="button" aria-label="Ver ${esc(p.n)}" style="transition-delay:${(k%4)*.07}s">
+    ${p.mayor?'<span class="age">+18</span>':''}
+    <div class="ph ${p.wide?'wide':''}" style="--bg:${p.bg}"><img src="img/p-${p.i}.webp" alt="${esc(p.n)}" loading="lazy"></div>
+    <h3>${p.n}</h3><div class="tag">${p.t}</div>${metaLine(p)}<p>${p.d}</p>
     <a class="pedir" href="${waLink('Hola, me interesa '+p.n+' de Caribean Coconut Oil')}" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg>Pedir</a>
   </article>`).join("");
 
@@ -334,7 +442,80 @@ document.querySelectorAll(".rv").forEach(el=>io.observe(el));
 
 // barra superior y parallax
 const top_=document.getElementById("top"), tex=document.getElementById("tex");
-addEventListener("scroll",()=>{const y=scrollY;top_.classList.toggle("solid",y>60);tex.style.transform=`translateY(${y*.25}px)`},{passive:true});
+const fab=document.getElementById("fab");
+addEventListener("scroll",()=>{const y=scrollY;top_.classList.toggle("solid",y>60);tex.style.transform=`translateY(${y*.25}px)`;fab.classList.toggle("show",y>innerHeight*.7)},{passive:true});
+
+// menú del celular
+const burger=document.getElementById("burger");
+const setMenu=o=>{top_.classList.toggle("open",o);burger.setAttribute("aria-expanded",o);burger.setAttribute("aria-label",o?"Cerrar menú":"Abrir menú")};
+burger.addEventListener("click",()=>setMenu(!top_.classList.contains("open")));
+document.querySelectorAll("#nav a").forEach(a=>a.addEventListener("click",()=>setMenu(false)));
+addEventListener("keydown",e=>{if(e.key==="Escape")setMenu(false)});
+
+// ficha de producto (estilo publicación)
+const pm=document.getElementById("pm"), track=document.getElementById("pm-track"), dots=document.getElementById("pm-dots"),
+      body=document.getElementById("pm-body"), media=document.getElementById("pm-media"),
+      prev=document.getElementById("pm-prev"), next=document.getElementById("pm-next");
+let lastFocus=null, open_=false;
+const slidesOf=p=>p.m&&p.m.length?p.m:[{t:"img",src:`img/p-${p.i}.webp`,alt:p.n}];
+function openP(k){
+  const p=P[k], sl=slidesOf(p);
+  lastFocus=document.activeElement;
+  media.style.setProperty("--bg",p.bg); media.style.background=p.bg;
+  track.innerHTML=sl.map(m=>m.t==="video"
+    ?`<div class="pm-slide"><video src="${esc(m.src)}" ${m.poster?`poster="${esc(m.poster)}"`:""} controls playsinline muted loop preload="metadata"></video></div>`
+    :`<div class="pm-slide"><img src="${esc(m.src)}" alt="${esc(m.alt||p.n)}"></div>`).join("");
+  dots.innerHTML=sl.map((_,i)=>`<b class="${i?"":"on"}"></b>`).join("");
+  pm.classList.toggle("multi",sl.length>1);
+  track.scrollLeft=0; syncArrows();
+  body.innerHTML=`<h3 id="pm-title">${p.n}</h3><div class="tag">${p.t}</div>${metaLine(p)}<p>${p.d}</p>`
+    +(p.uso?`<h4>Modo de uso</h4><p>${p.uso}</p>`:"")+(p.res?`<h4>Resultados</h4><p>${p.res}</p>`:"")
+    +(p.mayor?`<div class="pm-age"><b>Solo para mayores de 18 años.</b> Contiene aguardiente. Consume con responsabilidad.</div>`:"")
+    +`<a class="btn wa" href="${waLink('Hola, me interesa '+p.n+' de Caribean Coconut Oil')}" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg>Pedir por WhatsApp</a>`;
+  pm.classList.add("open"); pm.setAttribute("aria-hidden","false"); document.body.classList.add("lock"); open_=true;
+  history.pushState({pm:1},"");
+  document.getElementById("pm-x").focus();
+}
+function doClose(){
+  if(!open_) return; open_=false;
+  pm.classList.remove("open"); pm.setAttribute("aria-hidden","true"); document.body.classList.remove("lock");
+  track.querySelectorAll("video").forEach(v=>v.pause()); track.innerHTML="";
+  if(lastFocus&&lastFocus.focus) lastFocus.focus({preventScroll:true});
+}
+function closeP(){ if(history.state&&history.state.pm) history.back(); else doClose(); }
+addEventListener("popstate",doClose);
+function idx(){return Math.round(track.scrollLeft/(track.clientWidth||1))}
+function syncArrows(){
+  const n=track.children.length,i=idx();
+  prev.disabled=i<=0; next.disabled=i>=n-1;
+  [...dots.children].forEach((d,j)=>d.classList.toggle("on",j===i));
+  track.querySelectorAll("video").forEach((v,j)=>{ if(v.closest(".pm-slide")!==track.children[i]) v.pause() });
+}
+track.addEventListener("scroll",()=>requestAnimationFrame(syncArrows),{passive:true});
+const go=d=>track.scrollTo({left:(idx()+d)*track.clientWidth,behavior:"smooth"});
+prev.addEventListener("click",()=>go(-1)); next.addEventListener("click",()=>go(1));
+document.getElementById("pm-x").addEventListener("click",closeP);
+pm.addEventListener("click",e=>{if(e.target===pm) closeP()});
+addEventListener("keydown",e=>{
+  if(!open_) return;
+  if(e.key==="Escape") closeP();
+  else if(e.key==="ArrowLeft") go(-1);
+  else if(e.key==="ArrowRight") go(1);
+  else if(e.key==="Tab"){
+    const f=[...pm.querySelectorAll("button:not([disabled]),a[href]")].filter(x=>x.offsetParent!==null);
+    if(!f.length) return;
+    const a=f[0], z=f[f.length-1];
+    if(e.shiftKey&&document.activeElement===a){e.preventDefault();z.focus()}
+    else if(!e.shiftKey&&document.activeElement===z){e.preventDefault();a.focus()}
+  }
+});
+cards.addEventListener("click",e=>{
+  if(e.target.closest(".pedir")) return;
+  const c=e.target.closest(".card"); if(c) openP(+c.dataset.k);
+});
+cards.addEventListener("keydown",e=>{
+  if((e.key==="Enter"||e.key===" ")&&e.target.classList.contains("card")){e.preventDefault();openP(+e.target.dataset.k)}
+});
 
 // chispas doradas
 const sp=document.getElementById("sparks");
